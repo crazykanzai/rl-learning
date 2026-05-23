@@ -9,4 +9,5 @@ __pycache__/
 .DS_Store
 results/
 plots/
-
+.jupyter/
+notebooks/*_executed.ipynb
