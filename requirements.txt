@@ -1,0 +1,8 @@
+numpy
+matplotlib
+pandas
+jupyter
+gymnasium
+pygame
+tqdm
+
